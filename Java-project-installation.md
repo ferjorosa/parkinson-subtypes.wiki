@@ -7,10 +7,7 @@
 **Note:** Intellij IDEA is an IDE for Java/Scala, while not strictly necessary to explore the code and execute the scripts, we deem it advisable for people that are not very familiar with the Java virtual machine and the Scala ecosystem. While the source code of the project is 100% Java, the project built using the *Scala Build Tool* (SBT).
 
 ## Project installation
-The process is identical to any other SBT project.
-
-* Download/clone the project from Github.
-* Import it to Intellij (<a href="https://www.lagomframework.com/documentation/1.6.x/java/IntellijSbtJava.html">how to import an SBT project</a>)
+Once the Git project has been downloaded/cloned, then the process is identical to <a href="https://www.lagomframework.com/documentation/1.6.x/java/IntellijSbtJava.html">any other SBT project</a>.
 
 Once the installation has finished you should see something like this:
 
