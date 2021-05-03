@@ -10,3 +10,4 @@ Once Python 3 is installed, the following packages should be added:
 * <a href="https://www.scipy.org/">Scipy</a>
 
 For simplicity, you can simply install <a href="https://www.anaconda.com/">Anaconda toolkit</a>.
+
