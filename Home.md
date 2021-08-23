@@ -1,4 +1,4 @@
-Welcome to the parkinson-multidimensional-clustering wiki!
+Welcome to the parkinson-subtypes wiki!
 
 In order to work with this project, you need to first download/clone the project from Github. Then, there are two parts of installation, one for the Java section of the project, and another one for the Python section of the project:
 
